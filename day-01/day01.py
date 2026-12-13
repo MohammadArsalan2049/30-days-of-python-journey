@@ -1,0 +1,15 @@
+print("hello world")
+
+print(2+3)
+print(5+4)
+print(10-4)
+print(14*21)
+print(10/5)
+print(10%3)
+print(10 // 3)  
+print(2 ** 3)   
+
+print(type(10))
+print(type(10.5))
+print(type("hello"))
+print(type(True))
